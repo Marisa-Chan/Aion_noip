@@ -174,10 +174,7 @@ def analyze_packets_u16(pairs, unknown, fixed_A=None, max_packet_id=360):
 
 def main():
     global LANG
-    pairs = [
-        (0, 0xDE), (2, 0xDC), (3, 0xDD),
-        (4, 0xC2), (6, 0xC0), (8, 0xC6)
-    ]
+    pairs = []
     unknown = []
     fixed_A = None
     max_id = 360
